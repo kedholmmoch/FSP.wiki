@@ -41,5 +41,9 @@ The following routes, defined in <code>App</code>, will render components after 
 
 # BONUS:
 
-+ <code>/publication/pubId</code>
++ <code>/topics/topicId</code>
+    + <code>TopicDisplay</code>
++ <code>/bookmarks</code>
+    + <code>UserBookmarkIndex</code>
++ <code>/publications/pubId</code>
     + <code>PublicationDisplay</code>
