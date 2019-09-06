@@ -2,9 +2,9 @@
 
 The Components are organized as follows:
 
-- <code>Root</code>
-- - <code>App</code>
-- - - <code>Header</code>
++ <code>Root</code>
++ + <code>App</code>
++ + + <code>Header</code>
 - - - (Main Components)
 - - - _There isn't a single repeated footer over different pages_
 
