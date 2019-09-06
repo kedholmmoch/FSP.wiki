@@ -28,4 +28,16 @@
 - <code> DELETE api/replies/:id </code> - delete a published reply
 
 
-### <code>replies</code>
+### <code>follow(ing)s</code>
+- <code> POST api/follows </code> - follow another user
+- <code> DELETE api/follows/:id </code> - unfollow another user
+
+### <code>essay_plaudits</code>
+- <code> POST api/essay_plaudits </code> - give plaudits to an essay
+- <code> DELETE api/essay_plaudits/:id </code> - take away plaudits from an essay
+
+### <code>reply_plaudits</code>
+- <code> POST api/reply_plaudits </code> - give plaudits to a reply
+- <code> DELETE api/reply_plaudits/:id </code> - take away plaudits from a reply
+
+_No routes currently given for BONUS phases_
