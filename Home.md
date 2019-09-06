@@ -2,16 +2,7 @@
 
 ## **Medium**
 
-## MVPs
-
-* Stories
-* Commenting on stories
-* Follows and feed
-* Likes
-* Bonus: Topics/categories
-* Bonus: Bookmarks
-* Bonus: Tags
-* Bonus: Publications and Editors
+- MVP List
 
 
 ## Database Schema
