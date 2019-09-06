@@ -68,10 +68,11 @@
 * index on <code>email</code>, unique: true
 * index on <code>session_token</code>, unique: true
 * index on <code>profile_name</code>
-* <code>has_many:</code> stories, responses, following readers, followed authors, clapped stories, clapped responses, story claps, response claps, etc. (more for bonus)
+* <code>has_many:</code> essays, replies, following readers, followed authors, liked stories, liked responses, story plaudits, response plaudits, etc. (more for bonus)
 
 
-### <code>stories</code> table
+
+### <code>essays</code> table
 
 <table>
 <thead>
@@ -119,10 +120,11 @@
 * index on <code>author_id</code>
 * index on <code>title</code> (?)
 * <code>belongs_to:</code> author(user)
-* <code>has_many:</code> comments, claps, etc. (more for bonus)
+* <code>has_many:</code> replies, plaudits, etc. (more for bonus)
 
 
-### <code>responses</code> table (comments)
+
+### <code>replies</code> table (responses/comments)
 
 <table>
 <thead>
@@ -149,12 +151,12 @@
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
-<td align="left"><code>story_id</code></td>
+<td align="left"><code>essay_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
-<td align="left"><code>parent_response_id</code></td>
+<td align="left"><code>parent_reply_id</code></td>
 <td align="center">integer</td>
 <td align="left">optional: true, foreign key</td>
 </tr>
@@ -172,13 +174,14 @@
 </table>
 
 * <code>author_id</code> references <code>users</code>
-* <code>story_id</code> references <code>stories</code>
+* <code>essay_id</code> references <code>essays</code>
 * index on <code>author_id</code>
-* index on <code>story_id</code>
-* index on <code>parent_response_id</code>
-* has an optional <code>belongs_to: :parent_response association for nested comments (improve by nesting on one page)
-* <code>belongs_to:</code> author(user), story
-* <code>has_many:</code> claps (bonus: bookmark(ing)s, etc.)
+* index on <code>essay_id</code>
+* index on <code>parent_reply_id</code>
+* has an optional <code>belongs_to: :parent_reply association for nested replies (improve by nesting on one page)
+* <code>belongs_to:</code> author(user), essay
+* <code>has_many:</code> plaudits (bonus: bookmark(ing)s, etc.)
+
 
 
 ### <code>follow(ing)s</code> table (users following users)
@@ -221,12 +224,13 @@
 </table>
 
 * <code>follower_id</code> and <code>followed_id</code) both reference <code>users</code> (reflexive association)
-* <code>story_id</code> references <code>stories</code>
+* <code>essay_id</code> references <code>essays</code>
 * index on <code>[:follower_id, :followed_id], unique: true</code>
 * must prevent users from following selves, thru private method
 
 
-### <code>story_claps</code> table (likes on stories)
+
+### <code>essay_plaudits</code> table (likes on stories)
 
 <table>
 <thead>
@@ -243,12 +247,12 @@
 <td align="left">not null, primary key</td>
 </tr>
 <tr>
-<td align="left"><code>clapper_id</code></td>
+<td align="left"><code>liker_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
-<td align="left"><code>story_id</code></td>
+<td align="left"><code>essay_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
@@ -265,13 +269,14 @@
 </tbody>
 </table>
 
-* <code>clapper_id</code> references <code>users</code>
-* <code>story_id</code> references <code>stories</code>
-* index on <code>[:clapper_id, :story_id], unique: true</code>
-* must prevent users from liking own stories, via private method
+* <code>liker_id</code> references <code>users</code>
+* <code>essay_id</code> references <code>essays</code>
+* index on <code>[:liker_id, :essay_id], unique: true</code>
+* must prevent users from liking own essays, via private method
 
 
-### <code>response_claps</code> table (likes on comments)
+
+### <code>reply_plaudits</code> table (likes on responses/comments)
 
 <table>
 <thead>
@@ -288,7 +293,7 @@
 <td align="left">not null, primary key</td>
 </tr>
 <tr>
-<td align="left"><code>clapper_id</code></td>
+<td align="left"><code>liker_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
@@ -310,14 +315,14 @@
 </tbody>
 </table>
 
-* <code>clapper_id</code> references <code>users</code>
-* <code>response_id</code> references <code>responses</code>
-* index on <code>[:clapper_id, :response_id], unique: true</code>
-* must prevent users from liking own comments, via private method
+* <code>liker_id</code> references <code>users</code>
+* <code>reply_id</code> references <code>replies</code>
+* index on <code>[:liker_id, :reply_id], unique: true</code>
+* must prevent users from giving plaudits to own replies, via private method
 
 
 **Potential Bonus Tables:**
 * Bookmark(ing)s
 * Topics / Tags + Taggings
 * Publications
-
+* Editors
