@@ -1,6 +1,6 @@
-# FSP Project
+# FSP Project, Kevin Moch
 
-## **Medium**
+## **Materia** (Medium Clone)
 
 - [MVP List](https://github.com/kedholmmoch/FSP/wiki/MVP-List)
 - [Schema](https://github.com/kedholmmoch/FSP/wiki/Schema)
@@ -9,8 +9,8 @@
 ## Sample State
 
 {   
-  entities: {   
-    stories: {   
+>  entities: {   
+>>   stories: {   
       1: {   
         id: 1,   
         title: "Title 1",   
