@@ -9,8 +9,8 @@
 ## Sample State
 
 {   
->  entities: {   
->>   stories: {   
+  + entities: {   
+  +  + stories: {   
       1: {   
         id: 1,   
         title: "Title 1",   
