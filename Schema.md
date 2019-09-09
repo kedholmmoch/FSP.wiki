@@ -22,9 +22,9 @@
 <td align="left">not null, indexed, unique</td>
 </tr>
 <tr>
-<td align="left"><code>email</code></td>
-<td align="center">string</td>
-<td align="left">not null, indexed, unique</td>
+<td align="left"><code>~~email~~</code></td>
+<td align="center">~~string~~</td>
+<td align="left">~~not null, indexed, unique~~</td>
 </tr>
 <tr>
 <td align="left"><code>password_digest</code></td>
