@@ -77,30 +77,36 @@
 &nbsp;&nbsp; },   
 &nbsp;&nbsp; follows: {   
 &nbsp;&nbsp;&nbsp; 10: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 10,     
 &nbsp;&nbsp;&nbsp;&nbsp; followerId: 11,   
 &nbsp;&nbsp;&nbsp;&nbsp; followedId: 8,   
 &nbsp;&nbsp;&nbsp; },   
 &nbsp;&nbsp;&nbsp; 11: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 11,     
 &nbsp;&nbsp;&nbsp;&nbsp; followerId: 8,   
 &nbsp;&nbsp;&nbsp;&nbsp; followedId: 11,   
 &nbsp;&nbsp;&nbsp; },   
 &nbsp;&nbsp; },   
 &nbsp;&nbsp; essayClaps: {   
 &nbsp;&nbsp;&nbsp; 1: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 1,     
 &nbsp;&nbsp;&nbsp;&nbsp; likerId: 11,   
 &nbsp;&nbsp;&nbsp;&nbsp; essayId: 2,   
 &nbsp;&nbsp;&nbsp; },   
 &nbsp;&nbsp;&nbsp; 2: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 2,     
 &nbsp;&nbsp;&nbsp;&nbsp; likerId: 8,   
 &nbsp;&nbsp;&nbsp;&nbsp; essayId: 1,   
 &nbsp;&nbsp;&nbsp; },   
 &nbsp;&nbsp; },   
 &nbsp;&nbsp; replyPlaudits: {   
 &nbsp;&nbsp;&nbsp; 1: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 1,     
 &nbsp;&nbsp;&nbsp;&nbsp; likerId: 8,   
 &nbsp;&nbsp;&nbsp;&nbsp; replyId: 3,   
 &nbsp;&nbsp;&nbsp; },   
 &nbsp;&nbsp;&nbsp; 2: {   
+&nbsp;&nbsp;&nbsp;&nbsp; id: 2,     
 &nbsp;&nbsp;&nbsp;&nbsp; likerId: 11,   
 &nbsp;&nbsp;&nbsp;&nbsp; replyId: 1,   
 &nbsp;&nbsp;&nbsp; },   
