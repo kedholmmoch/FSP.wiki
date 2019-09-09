@@ -65,7 +65,7 @@
 </table>
 
 * index on <code>username</code>, unique: true
-* index on <code>email</code>, unique: true
+* <s>index on <code>email</code>, unique: true</s>
 * index on <code>session_token</code>, unique: true
 * index on <code>profile_name</code>
 * <code>has_many:</code> essays, replies, following readers, followed authors, liked stories, liked responses, story plaudits, response plaudits, etc. (more for bonus)
