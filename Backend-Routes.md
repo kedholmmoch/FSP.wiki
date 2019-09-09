@@ -1,4 +1,10 @@
-## Backend Routes
+# Backend Routes
+
+## HTML
+- `GET /` `StaticPagesController#root     
+     
+
+## API Endpoints
 
 ### <code>users</code>
 - <code> POST api/users </code> - sign up
