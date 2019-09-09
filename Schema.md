@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="left"><code>body</code></td>
-<td align="center">string</td>
+<td align="center">text</td>
 <td align="left">not null</td>
 </tr>
 <tr>
