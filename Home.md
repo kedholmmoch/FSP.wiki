@@ -1,6 +1,10 @@
 # FSP Project, Kevin Moch
 
-## **Materia** (Medium Clone)
+Welcome to the project wiki for Materia, a Medium clone.
+
+## **Materia**
+
+
 
 - [MVP List](https://github.com/kedholmmoch/FSP/wiki/MVP-List)
 - [Schema](https://github.com/kedholmmoch/FSP/wiki/Schema)
