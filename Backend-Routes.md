@@ -27,7 +27,7 @@
 
 ### <code>replies</code>
 - <code> POST api/replies </code> - save/publish a new reply
-- <code> GET api/replies/:id </code> - display (show) page for single reply (is this necessary?)
+- <code> GET api/replies/:id </code> - display (show) page for single reply (OLD -- will prob. display on essay page)
 - <code> GET api/replies </code> - returns all replies, or replies filtered by <code>essay_id</code>
 - - (probably nested under parent reply)
 - <code> PATCH api/replies/:id </code> - edit a published reply
