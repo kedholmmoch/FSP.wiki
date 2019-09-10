@@ -113,7 +113,11 @@
 &nbsp;&nbsp; },   
 &nbsp; },   
 &nbsp; ui: {   
-&nbsp;&nbsp; loading: true/false   
+&nbsp;&nbsp; loading: true/false,   
+&nbsp;&nbsp; modal: null,     
+&nbsp;&nbsp; filters: {     
+     
+&nbsp;&nbsp; }      
 &nbsp; },   
 &nbsp; errors: {    
 &nbsp;&nbsp; login: ["Incorrect username/password combination"],   
