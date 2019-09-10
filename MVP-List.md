@@ -1,6 +1,6 @@
 ## MVP List
 
-Materia (name subject to change), a Medium clone, is an online publishing platform that allows users to publish and short-form essays that can be viewed and given plaudits by other users.
+_Materia_, a Medium clone, is an online publishing platform that allows users to publish and short-form essays that can be viewed and given plaudits by other users.
 
 ### 1. Hosting on Heroku (09/11/2019 (?))
 
