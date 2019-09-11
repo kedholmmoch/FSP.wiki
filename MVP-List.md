@@ -2,7 +2,7 @@
 
 _Materia_, a Medium clone, is an online publishing platform that allows users to publish and short-form essays that can be viewed and given plaudits by other users.
 
-### 1. Hosting on Heroku (09/11/2019 (?))
+### 1. Hosting on Heroku (09/10/2019)
 
 ### 2. New account creation, login, and guest/demo login (9/10/2019, 2 days)
 - Users can sign up, sign in, and log out
