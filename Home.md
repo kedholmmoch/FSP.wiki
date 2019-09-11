@@ -4,7 +4,7 @@ Welcome to the project wiki for Materia, a Medium clone.
 
 ## **Materia**
 
-[Materia Live Demo](https://en.wikipedia.org/wiki/HTTP_404)
+[Materia Live Demo](https://materia-app.herokuapp.com/#/)
 
 - [MVP List](https://github.com/kedholmmoch/FSP/wiki/MVP-List)
 - [Schema](https://github.com/kedholmmoch/FSP/wiki/Schema)
