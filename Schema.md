@@ -109,6 +109,21 @@
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
+<td align="left"><code>published</code></td>
+<td align="center">boolean</td>
+<td align="left">not null, default: false</td>
+</tr>
+<tr>
+<td align="left"><code>featured</code></td>
+<td align="center">boolean</td>
+<td align="left">not null, default: false</td>
+</tr>
+<tr>
+<td align="left"><code>image_url</code></td>
+<td align="center">string</td>
+<td align="left"></td>
+</tr>
+<tr>
 <td align="left"><code>created_at</code></td>
 <td align="center">datetime</td>
 <td align="left">not null</td>
@@ -124,6 +139,7 @@
 * <code>author_id</code> references <code>users</code>
 * index on <code>author_id</code>
 * index on <code>title</code> (?)
+* private method to prevent un-published essays from being featured essays
 * <code>belongs_to:</code> author(user)
 * <code>has_many:</code> replies, plaudits, etc. (more for bonus)
 
