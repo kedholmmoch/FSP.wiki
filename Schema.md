@@ -104,7 +104,7 @@
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left"><code>author_id</code></td>
+<td align="left"><code>user_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
@@ -136,9 +136,9 @@
 </tbody>
 </table>
 
-* <code>author_id</code> references <code>users</code>
-* index on <code>author_id</code>
-* index on <code>title</code> (?)
+* <code>user_id</code> references <code>users</code>
+* index on <code>user_id</code>, also a foreign key
+* index on <code>title</code>
 * private method to prevent un-published essays from being featured essays
 * <code>belongs_to:</code> author(user)
 * <code>has_many:</code> replies, plaudits, etc. (more for bonus)
