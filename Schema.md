@@ -47,6 +47,11 @@
 <td align="left">not null</td>
 </tr>
 <tr>
+<td align="left"><code>image_url</code></td>
+<td align="center">string</td>
+<td align="left"></td>
+</tr>
+<tr>
 <td align="left"><code>twitter_url</code></td>
 <td align="center">string</td>
 <td align="left"></td>
