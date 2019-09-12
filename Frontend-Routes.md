@@ -26,7 +26,7 @@ The following routes, defined in <code>App</code>, will render components after 
 + <code>/essays/new</code> : `New Essay Form Container`
     + `Essay CRUD Dropdown Menu`
     + <code>Essay Form</code>
-+ <code>/essays/edit</code> : `Edit Essay Form Container`
++ <code>/essays/essayId/edit</code> : `Edit Essay Form Container`
     + <code>Essay Form</code>
     + `Essay CRUD Dropdown Menu`
 
